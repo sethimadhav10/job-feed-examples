@@ -1,0 +1,5 @@
+__pycache__/
+.env
+new_jobs.jsonl
+remote_jobs.csv
+markdown/
